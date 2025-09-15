@@ -18,8 +18,11 @@ This project contains a series of assembly and C programs developed for the Embe
 ## Script Summary
 
 ### Assembly Scripts
-- **Lab1_1.asm, Lab1_2.asm:** Basic assembly exercises (add a short description if needed)
-- **Lab2_1.asm, Lab2_2.asm, Lab2_3.asm:** Bit manipulation, sequence analysis, and display routines
+- **Lab1_1.asm:** Finds the largest number in a list of integers and stores the result.
+- **Lab1_2.asm:** Converts a binary number to its decimal representation and stores the digits in memory.
+- **Lab2_1.asm:** Calculates the maximum number of consecutive '1' bits in a list of 32-bit numbers.
+- **Lab2_2.asm:** Calculates the maximum number of consecutive '0' bits in a list of 32-bit numbers.
+- **Lab2_3.asm:** Analyzes 32-bit numbers for the longest sequences of 1s, 0s, and alternating bits; displays results on 7-segment displays.
 - **Lab3_1.asm:** Iterative sum from 1 to N
 - **Lab3_2.asm:** Bubble sort algorithm for integer arrays
 - **Lab3_3.asm:** Recursive sum from 1 to N
@@ -41,5 +44,3 @@ Each script demonstrates key concepts in embedded systems, including:
 - Interrupt handling
 - Real-time control and display
 - Hardware/software integration
-
-For more details, see comments within each script.

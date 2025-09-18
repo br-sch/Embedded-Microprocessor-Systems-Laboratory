@@ -1,9 +1,9 @@
-.text
 /*
  * This program calculates the sum of all integers from N down to 1 (i.e., computes N!).
  * The value of N is defined in the data section. The result is stored in register r2.
  * The FINDSUM subroutine performs the summation using a loop.
  */
+.text
 .global _start
 
 _start:

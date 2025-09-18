@@ -1,5 +1,3 @@
-#include <stdint.h>
-
 /*
  * This program implements a digital stopwatch on an FPGA board using C.
  * It tracks minutes, seconds, and hundredths of a second, displaying the time on 7-segment displays.

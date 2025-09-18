@@ -1,3 +1,12 @@
+/* 
+ * This program processes a list of 32-bit numbers and, for each number, calculates:
+ * 1. The maximum number of consecutive '1' bits (ONES subroutine)
+ * 2. The maximum number of consecutive '0' bits (ZEROES subroutine)
+ * 3. The maximum number of consecutive alternating bits (ALTERNATE subroutine, e.g., 101010...)
+ * It iterates through the list, updates the maximum found for each category, and halts at the end.
+ * The numbers to be tested are defined in the TEST_NUM section.
+ */
+
 .text
 .global _start
 _start:
@@ -79,11 +88,3 @@ TEST_NUM:
 .word 0x0
 .end
 
-/* 
- * This program processes a list of 32-bit numbers and, for each number, calculates:
- * 1. The maximum number of consecutive '1' bits (ONES subroutine)
- * 2. The maximum number of consecutive '0' bits (ZEROES subroutine)
- * 3. The maximum number of consecutive alternating bits (ALTERNATE subroutine, e.g., 101010...)
- * It iterates through the list, updates the maximum found for each category, and halts at the end.
- * The numbers to be tested are defined in the TEST_NUM section.
- */

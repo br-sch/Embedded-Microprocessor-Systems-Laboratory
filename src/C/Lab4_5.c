@@ -1,6 +1,3 @@
-#include <stdint.h>
-#include <string.h>
-
 /*
  * This program scrolls a text message across the 7-segment displays of an FPGA board.
  * The message scrolls automatically at a fixed interval, controlled by an interval timer.

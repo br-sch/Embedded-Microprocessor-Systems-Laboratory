@@ -1,4 +1,3 @@
-.text
 /*
  * This program processes a list of 32-bit numbers and, for each number, calculates:
  * 1. The maximum number of consecutive '1' bits (ONES subroutine)
@@ -8,6 +7,7 @@
  * the results on the 7-segment displays of the DE-series FPGA board.
  * The numbers to be tested are defined in the TEST_NUM section.
  */
+.text
 .global _start
 _start:
 

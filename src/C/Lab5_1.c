@@ -1,5 +1,3 @@
-#include "nios2_ctrl_reg_macros.h"
-
 /*
  * This program demonstrates interrupt-driven control of 7-segment displays on an FPGA board.
  * Pressing pushbuttons toggles the display of digits '1', '2', and '3' on HEX1, HEX2, and HEX3 respectively.

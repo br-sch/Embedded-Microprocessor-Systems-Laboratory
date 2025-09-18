@@ -1,5 +1,3 @@
-#include <stdint.h>
-
 /*
  * This program analyzes a 32-bit integer to find:
  * 1. The longest sequence of consecutive 1s

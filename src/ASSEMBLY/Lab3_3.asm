@@ -1,10 +1,8 @@
-
 /*
  * This program calculates the sum of all integers from 1 to N using a recursive subroutine (FINDSUM).
  * The value of N is defined in the data section. The result is stored in register r2.
  * Demonstrates recursion and stack usage in assembly.
  */
-
 .text
 .global _start
 

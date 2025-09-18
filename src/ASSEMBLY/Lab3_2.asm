@@ -1,9 +1,9 @@
-.text
 /*
  * This program implements the Bubble Sort algorithm in assembly to sort a list of integers in descending order.
  * The list and its length are defined in the data section. The sorting is performed in-place.
  * The SWAP subroutine exchanges two elements if the first is smaller than the second.
  */
+.text
 .global _start
 
 # Main program start

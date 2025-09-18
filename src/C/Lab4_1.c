@@ -1,5 +1,3 @@
-#include <stdio.h>
-
 /*
  * This program finds and prints the largest number in a given array of integers.
  * It iterates through the array, compares each element, and keeps track of the maximum value found.

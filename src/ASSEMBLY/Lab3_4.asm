@@ -1,4 +1,3 @@
-.text
 /*
  * This program calculates the Nth Fibonacci number using a recursive subroutine (FIBONACCI).
  * The value of N is defined in the data section. The result is stored in register r2.

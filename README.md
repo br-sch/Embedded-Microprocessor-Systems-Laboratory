@@ -1,4 +1,4 @@
-# Embedded Microprocessor Systems Laboratory
+# Embedded Microprocessor Systems
 
 This project contains a series of assembly and C programs developed for the Embedded Microprocessor Systems Laboratory course. The scripts are designed to run on the Altera DE2-115 FPGA development board, using the Nios II soft-core processor. Code is written in both assembly and C, and is compiled and loaded using the Intel/Altera Quartus II and Nios II IDE tools.
 
